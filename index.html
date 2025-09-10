@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>ATM Machine</h1>
+
+    <!-- Login Section -->
+    <div id="login-section" class="section">
+      <h2>Login</h2>
+      <label for="account-number">Account Number:</label>
+      <input type="text" id="account-number" placeholder="Enter Account Number">
+      <label for="pin">PIN:</label>
+      <input type="password" id="pin" placeholder="Enter PIN">
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- ATM Menu Section (hidden initially) -->
+    <div id="atm-menu-section" class="section" style="display: none;">
+      <h2>Welcome to your ATM</h2>
+      <p id="balance-text">Balance: $0</p>
+      <button onclick="showDeposit()">Deposit Money</button>
+      <button onclick="showWithdraw()">Withdraw Money</button>
+      <button onclick="showGenerateMoney()">Generate Money</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Deposit Section (hidden initially) -->
+    <div id="deposit-section" class="section" style="display: none;">
+      <h2>Deposit Money</h2>
+      <input type="number" id="deposit-amount" placeholder="Amount to Deposit">
+      <button onclick="deposit()">Deposit</button>
+      <button onclick="closeDeposit()">Cancel</button>
+    </div>
+
+    <!-- Withdraw Section (hidden initially) -->
+    <div id="withdraw-section" class="section" style="display: none;">
+      <h2>Withdraw Money</h2>
+      <input type="number" id="withdraw-amount" placeholder="Amount to Withdraw">
+      <button onclick="withdraw()">Withdraw</button>
+      <button onclick="closeWithdraw()">Cancel</button>
+    </div>
+
+    <!-- Generate Money Section (hidden initially) -->
+    <div id="generate-section" class="section" style="display: none;">
+      <h2>Generate Money</h2>
+      <input type="number" id="generate-amount" placeholder="Amount to Generate">
+      <button onclick="generateMoney()">Generate</button>
+      <button onclick="closeGenerateMoney()">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
