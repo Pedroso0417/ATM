@@ -5,7 +5,7 @@ body {
 }
 
 .container {
-  width: 340px;  /* Width of an ATM card */
+  width: 300px;  /* Width of an ATM card */
   height: 214px; /* Height of an ATM card */
   margin: 0 auto;
   background-color: white;
@@ -18,10 +18,31 @@ body {
   padding: 10px;
 
   /* Adding background image */
-  background-image: url('./atm-card/debit-card.avif'); /* Replace with your image URL */
+  background-image: url('./atm-card/atm-machine.jpg'); /* Replace with your image URL */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+/* Style for the ATM menu section */
+#atm-menu-section {
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.cover-image-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cover-image {
+  width: 80%; /* Adjust the width to fit within the container */
+  max-width: 400px; /* Limit the max width */
+  border-radius: 10px; /* Optional: give the image rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: add a shadow for style */
 }
 
 h1 {
